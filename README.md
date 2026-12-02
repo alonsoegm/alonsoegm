@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Alonso Gallegos
 
-**Forward Deployed Engineer at HatchWorks AI
+**Forward Deployed Engineer at HatchWorks AI**
 
 I help clients decide what’s worth building, then I build it. I bring 12+ years in software engineering to that work. As the sole engineer on a field-sales product, I took it from discovery to an MVP the client accepted in **about 10 weeks**.
 
